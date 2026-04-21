@@ -1,0 +1,38 @@
+# 依赖目录
+node_modules/
+backend/__pycache__/
+backend/.venv/
+
+# 环境变量文件
+.env
+.env.local
+.env.*.local
+
+# 构建产物
+dist/
+dist-ssr/
+*.local
+
+# 编辑器文件
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 操作系统文件
+.DS_Store
+Thumbs.db
+
+# 测试文件
+coverage/
+.coverage
+.pytest_cache/
+
+# 日志文件
+logs/
+*.log
+
+# 其他临时文件
+*.tmp
+*.temp
